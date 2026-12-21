@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../Security-Monitoring-IOT"
+		},
+		{
+			"name": "SecurityExpress_Node",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
